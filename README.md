@@ -171,4 +171,4 @@ Ce projet a été réalisé dans le cadre du module **Coding Week** à l'**EIGSI
 
 ---
 
-*EIGSICA Flight Simulator — Développé par KONATE Check Chris — Promo 28 EIGSICA Casablanca — 2025*
+*EIGSICA Flight Simulator — Développé par KONATE Check Chris — Promo 28 EIGSICA Casablanca — 2026*
